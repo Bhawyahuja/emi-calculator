@@ -1,0 +1,66 @@
+/* Global design tokens and base styles. Component styles live in App.css. */
+:root {
+  --bg: #f1f5f1;
+  --surface: #ffffff;
+  --border: #d6e0d8;
+  --control-border: #819388;
+  --text: #41564d;
+  --text-strong: #142d23;
+  --text-muted: #52675e;
+
+  --accent: #23704e;
+  --accent-strong: #184c37;
+  --accent-soft: #f1f6f1;
+  --interest: #ca8b39;
+  --error: #b42318;
+  --focus: var(--accent);
+
+  --radius: 18px;
+  --shadow: 0 12px 32px rgba(20, 45, 35, 0.06);
+
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-strong);
+  line-height: 1.2;
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Hides content visually but keeps it available to screen readers. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
